@@ -1,0 +1,66 @@
+<section class="hero">
+  <div class="hero__content">
+    <p class="eyebrow">
+      <span class="eyebrow__line"></span> MÁS QUE UN CORTE · UNA EXPERIENCIA
+    </p>
+    <h1>ESTILO QUE<br /><span>DEJA HUELLA.</span></h1>
+    <p class="hero__description">
+      Bienvenido a <b>The Barber Tuty</b>. Un espacio donde el estilo se
+      encuentra con la precisión. Organizamos turnos, clientes y servicios en un
+      solo lugar.
+    </p>
+    <div class="button-row">
+      <a
+        class="btn btn--primary"
+        [routerLink]="auth.estaLogueado() ? '/panel' : '/login'"
+        >{{ auth.estaLogueado() ? "Ir al panel" : "Acceder al sistema" }}
+        <span>↗</span></a
+      ><a class="btn btn--outline" routerLink="/login">Conocer el sistema</a>
+    </div>
+    <div class="hero__metrics">
+      <div><strong>01.</strong><span>Atención personalizada</span></div>
+      <div><strong>02.</strong><span>Turnos organizados</span></div>
+      <div><strong>03.</strong><span>Profesionalismo</span></div>
+    </div>
+  </div>
+  <div class="hero__art" aria-hidden="true">
+    <div class="hero__circle"></div>
+    <div class="barber-pole"><div class="barber-pole__stripes"></div></div>
+    <div class="hero__art-caption">EST. 2026 <span>BARBER SHOP</span></div>
+    <div class="hero__spark">✂</div>
+  </div>
+</section>
+<section class="services-preview">
+  <p class="eyebrow">LO QUE HACEMOS</p>
+  <h2>LA DIFERENCIA ESTÁ <em>EN LOS DETALLES.</em></h2>
+  <div class="preview-grid">
+    <article>
+      <span>01 /</span>
+      <h3>Cortes clásicos</h3>
+      <p>Estilo, precisión y atención en cada detalle.</p>
+    </article>
+    <article>
+      <span>02 /</span>
+      <h3>Barba & perfilado</h3>
+      <p>Terminaciones cuidadas para una imagen impecable.</p>
+    </article>
+    <article>
+      <span>03 /</span>
+      <h3>Experiencia completa</h3>
+      <p>Combinamos corte, barba y asesoramiento.</p>
+    </article>
+  </div>
+</section>
+
+<section class="services-preview ubicacion" aria-labelledby="ubicacion-titulo">
+  <p class="eyebrow">NUESTRA UBICACIÓN</p>
+  <h2 id="ubicacion-titulo">ENCONTRANOS.</h2>
+  <div class="ubicacion-grid">
+    <div class="ubicacion-info">
+      <h3>THE BARBER TUTY</h3>
+      <p>{{ direccion }}</p>
+      <a class="btn btn--primary" [href]="comoLlegar" target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
+    </div>
+    <iframe class="ubicacion-mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3279.524152598367!2d-58.325281425091795!3d-34.71718016349766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a3327efc44b15f%3A0xf4b9f6d1886c8754!2sCnel.%20Lynch%20984%2C%20B1875%20Bernal%20Oeste%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1796835520654!5m2!1ses-419!2sar" title="Ubicación de The Barber Tuty" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+</section>
